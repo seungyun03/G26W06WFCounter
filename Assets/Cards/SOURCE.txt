@@ -1,0 +1,5 @@
+Card image source (linked in the class PDF):
+https://code.google.com/archive/p/vector-playing-cards/downloads
+Archive:
+https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/vector-playing-cards/PNG-cards-1.3.zip
+Original filenames are preserved. J/Q/K use the *2.png variants.

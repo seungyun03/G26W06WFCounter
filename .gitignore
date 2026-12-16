@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.db
+*.db-shm
+*.db-wal
+TestResults/
+
+x64/
+Debug/
+Release/
+*.VC.db
+test-result.json
